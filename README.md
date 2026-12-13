@@ -65,6 +65,6 @@ Vim 版は単体で動きます。Neovim で定義した 136 グループのう�
 
 ## 来歴とライセンス
 
-配色の着想元には Vim の [darkblue](https://github.com/vim/vim/blob/7f2dd1e90c1d4a30c791fae20014594641769a1e/runtime/colors/darkblue.vim)（Bohdan Vlasyuk 氏が保守した版）があります。Vim 本体や同梱テーマのソースは含みません。
+旧 Vim 版では、Vim に同梱されていた [darkblue](https://github.com/vim/vim/blob/7f2dd1e90c1d4a30c791fae20014594641769a1e/runtime/colors/darkblue.vim)（Bohdan Vlasyuk 氏が保守した版）のハイライト項目とその並びを参考にしていました。公開版では、手元で調整した Neovim の配色を基準にして、Lua と Vim script で色を適用する処理を書き直しました。Vim 本体や同梱テーマのソースは含みません。
 
 [MIT License](LICENSE)
